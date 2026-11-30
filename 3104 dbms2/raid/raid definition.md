@@ -1,0 +1,1 @@
+raid (redundant array of independent disks) is a way of storing the same data in different places on multiple hard disks or solid state drives (ssd) to protect data in the case of a drive failure. there are different raid levels. raid is collection of various disk organization techniques. it is used to get better disk performance, reliability or both. 

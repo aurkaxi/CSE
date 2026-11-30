@@ -1,0 +1,3 @@
+raid 2 is  raid level that is less commonly used in practical implementations
+stripes data at the bit level across multiple disks. each bit of data is spread across the disks in the array. striping at such a fine grained level allows for high data transfer rates
+employs error correcting codes to detect and correct errors. ecc bits are calculated and stored on dedicated ecc disks. the ecc bits are used to reconstruct the original data in case of errors during retrieval.

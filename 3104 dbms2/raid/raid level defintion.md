@@ -1,0 +1,1 @@
+raid devices use different versions, called levels. the original paper that coined the term and developed the raid setup concept defined six levels of raid, 0 through 5. this numbered system enabled those in it to differentiate raid versions.

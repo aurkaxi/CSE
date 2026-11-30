@@ -1,0 +1,2 @@
+raid 10 (1+0 or 0+1) combines the concepts of mirroring and striping. the data is mirrored by writing identical copies to multiple drives, ensuring redundancy and data protection. the mirrored drives are then striped together to create a larger logical volume.
+raid 10 provides fault tolerance by mirroring the data across multiple drives. if one drive fails, its mirror drive continues to provide access to the data without interruption. raid 10 can tolerate the failure of multiple drives as long as each drive in a mirrored pair remains operational.
