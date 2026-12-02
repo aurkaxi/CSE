@@ -1,0 +1,7 @@
+this hashing method is used to overcome the problems of static hashing - bucket overflow. in this method of hashing, data buckets grows or shrinks as the records increases or decreases. this method of hashing is known as extendable hashing method. 
+for example: consider there are three records r1, r2, and r3 are in the table. these records generate addresses 100100, 0101110, and 110110 respectively. this method of storing considers only part of this address, especially only first one bit to store the data. so it tries to load three of them at address 0 and 1. 
+what will happen to r3 here? there is no bucket space for r3. the bucket has to grow dynamically to accommodate r3. so it changes the address have 2 bits rather than 1 bit, and then it updates the existing data to have 2 bit address. then it tries to accommodate r3.
+![[dynamic hashing.png]]
+now we can see that address of r1 and r2 are changed to reflect the new address and r3 is also inserted. as the size of the data increases it tries to insert in the existing buckets. if no buckets are available, the number of bits is increased to consider larger address, and hence increasing the buckets. 
+if we delete any record and if the data be stored with lesser buckets, it shrinks the bucket size. it does the opposite ow what we have seen above.
+this is how a dynamic hashing works.

@@ -1,0 +1,1 @@
+in static hashing, the resultant data bucket address will always be the same. for example if mod-5 hash function is used, then it shall generate only 5 values. the output address shall always be same for that function. the number of buckets provided remains unchanged at all times. 
