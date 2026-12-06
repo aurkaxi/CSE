@@ -4,7 +4,7 @@
 	3. Describe some different kinds of services that are benefited by networking technology in today’s world. [[13. real world network]]
 	4. Compare the OSI model with the TCP/IP model. [[2. OSI vs TCP]]
 	5. Why is an ad-hoc network called an infrastructure-less network? [[4 adhoc]]
-	6. What is Dynamic Topology? [[7. Dynamic Topology?]]
+	6. What is Dynamic Topology? [[7. Dynamic Topology]]
 2. Switching, Delay, Bandwidth & Throughput
 	1. Define switching and explain the different types of switching techniques used in computer networks. [[4. switching]]
 	2. Does the Internet use virtual-circuit switching? Justify. [[2.2 virtual circuit]]
@@ -60,7 +60,7 @@ A’s Forwarding Table at t = 5 s
 | e           | --       | inf  |
 | f           | --       | inf  |
 6. IPv4 Addressing – Concepts (Classes, Subnetting, CIDR, NAT)
-	1. What is sub-netting and why is it used in IP? [[why subnet]]
+	1. What is sub-netting and why is it used in IP? [[15. sub-netting]]
 	2. What are the different classes of IPv4 addresses (A, B, C, D and E)? Discuss their address formats and give the range of each class. [[8. IPv4 class]]
 	3. How does CIDR differ from traditional (classful) IP addressing? Write down several advantages of CIDR over the traditional class-based addressing system. [[23. CIDR]] [[24. cidr]]
 	4. Mention the 3 points which should be kept in mind while supernetting. Explain with proper example. [[4. supernetting]]
@@ -76,7 +76,7 @@ A’s Forwarding Table at t = 5 s
 		    5. 150.0.150.150
 		    6. 200.1.10.100
 		    7. 220.15.1.10
-	    2. How many bits are allocated for Network ID and Host ID in the address 23.192.157.234? [[subnet mask bits]]
+	    2. How many bits are allocated for Network ID and Host ID in the address 23.192.157.234? [[22. net host id]]
 	    3. Given IP address 132.6.17.85 and default class B mask, find the beginning address (network address). [[6. network address]]
 	    4. If a class B network on the Internet has a subnet mask of 255.255.248.0, what is the maximum number of hosts per subnet? [[9. subnet size]]
 	2. CIDR, subnet masks & subnetting
@@ -92,11 +92,11 @@ A’s Forwarding Table at t = 5 s
 			4. Determine the subnet mask for 11 subnets with 11 hosts each in 192.168.1.0.
 	    5. [[range from ip]] A classless address is given as 167.199.170.82/27. Calculate the number of addresses in the network.
 	    6. Given the CIDR representation 20.10.30.35/27, find the range of IP addresses in the CIDR block. [[22 cidr]]
-	    7. [[subnet to network]] A packet is received which has destination address 200.1.2.20/26. Find and explain how the router will identify which subnet address the network belongs to.
+	    7. [[23. subnet]] A packet is received which has destination address 200.1.2.20/26. Find and explain how the router will identify which subnet address the network belongs to.
 	    8. [[16. subnet]] A customer is using a Class C network of 192.168.10.0 subnetted with a 28-bit subnet mask.
 		    1. Find the assignable addresses available in each of the subnets.
 		    2. Given a subnet of 172.16.5.6/21, identify the IP addresses that belong to this subnet.
-	    9. [[subnet]] Consider the 128.100.112.0/21 block of IP addresses. This block must be divided into four sub-networks that each have at least 500 IP addresses.
+	    9. [[16 flsm]] Consider the 128.100.112.0/21 block of IP addresses. This block must be divided into four sub-networks that each have at least 500 IP addresses.
 		    1. Give the subnet mask of the four new sub-networks.
 		    2. Specify the network address and the network prefix for each sub-network.
 		    3. Identify the broadcast IP address for each sub-network.
@@ -104,7 +104,7 @@ A’s Forwarding Table at t = 5 s
 	    1. [[5. supernetting]] Suppose 4 small networks of class C: 196.1.16.0/24, 196.1.17.0/24, 196.1.18.0/24, 196.1.19.0/24. Check whether the three conditions of supernetting are satisfied or not, and then build a bigger network that has a single network ID.
 	4. VLSM / IP plan design
 	    1. An organization has the network 172.16.0.0/24 and requires subnets for: LAN 1 – 60 hosts, LAN 2 – 30 hosts, LAN 3 – 14 hosts, LAN 4 – 6 hosts. [[3 vlsm]]
-	    2. An organization has the 192.168.1.0/24 network with four departments: Sales – 100 computers, Purchase – 50 computers, Accounts – 25 computers, Management – 5 computers. Calculate the VLSM. [[vlsm]]
+	    2. An organization has the 192.168.1.0/24 network with four departments: Sales – 100 computers, Purchase – 50 computers, Accounts – 25 computers, Management – 5 computers. Calculate the VLSM. [[20. vlsm]]
 	    3. A network consists of three LANs (LAN1, LAN2, LAN3) connected with three serial links F, G and H, each with 2 hosts. Design an IP plan using VLSM if your class IP is 192.168.10.0/24, where LAN1 has 25 hosts, LAN2 has 55 hosts and LAN3 has 12 hosts. [[6. vlsm]]
 	    4. [[vlsm 5]] Considering minimum wastage, allocate a suitable classful IP address to the given network, and determine the Network Address, Broadcast Address, and Subnet Mask for each LAN and WAN.
 	   ![[Pasted image 20261202220932.png]]
@@ -118,7 +118,7 @@ A’s Forwarding Table at t = 5 s
 	6. If a block of 1 million addresses is allocated every picosecond, how long will the addresses last? [[17. 1 million]]
 10. Transport Layer: TCP & UDP
 	1. Compare and contrast TCP and UDP, highlighting their features and applications. [[5. TCP vs UDP.]]
-	2. What are the advantages of using UDP over TCP? [[13. UDP over TCP?]]
+	2. What are the advantages of using UDP over TCP? [[13. UDP over TCP]]
 	3. Analyze the scenarios where connectionless and connection-oriented services are used. [[17. 1 million]]
 	4. What is meant by handshaking protocol? Explain its importance in establishing network connections. [[15. handshaking]]
 	5. Explain the three-way handshake mechanism with proper diagram. [[7. three-way handshake]]
