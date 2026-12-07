@@ -35,8 +35,8 @@
 
 ### 4 Addresses (Data) vs. 1 Address (CTS / ACK)
 
-|**Aspect**|**Data Frame**|**CTS / ACK Frame**|
-|---|---|---|
-|**Header / Size**|Full MAC header + body + FCS.|`FC (2 B)|
-|**Addresses**|Up to 4 (RA, TA, SA/DA/BSSID).|**1 only** (**RA**).|
-|**Reason**|Crosses APs/LANs needing hop + end-to-end MACs.|Immediate single-hop reply; copies sender's **TA** into **RA**, keeping control frames tiny and fast.|
+| **Aspect**        | **Data Frame**                                  | **CTS / ACK Frame**                                                                                   |
+| ----------------- | ----------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| **Header / Size** | Full MAC header + body + FCS.                   | `FC (2 B)                                                                                             |
+| **Addresses**     | Up to 4 (RA, TA, SA/DA/BSSID).                  | **1 only** (**RA**).                                                                                  |
+| **Reason**        | Crosses APs/LANs needing hop + end-to-end MACs. | Immediate single-hop reply; copies sender's **TA** into **RA**, keeping control frames tiny and fast. |

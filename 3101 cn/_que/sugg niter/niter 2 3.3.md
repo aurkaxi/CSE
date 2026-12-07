@@ -1,6 +1,6 @@
 1. Consider the network below, starting at t = 10 s with synchronized clocks. Complete node A’s forwarding tables at 15 s, 25 s, and 35 s using distance-vector routing
 
-![[3101 cn/Attachments/Pasted image 20261202220104.png]]
+![[Pasted image 20261202220104.png]]
 
 ## **Distance Vector Routing – Node A**
 

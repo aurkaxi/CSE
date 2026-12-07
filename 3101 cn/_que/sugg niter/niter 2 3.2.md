@@ -1,6 +1,6 @@
 For the given graph, determine the shortest paths from node B, and construct the least-cost path tree with forwarding table using Dijkstra’s algorithm.
 
-![[3101 cn/Attachments/_sugg niter 2.png]]
+![[_sugg niter 2.png]]
 
 ### Graph Edges (from diagram)
 
