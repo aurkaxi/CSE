@@ -1,0 +1,1 @@
+A multi-core CPU is ideal for multitasking and running applications that require high levels of performance or processing large datasets. This type of processor can divide tasks among the cores, allowing each to handle its own piece. A multi-core CPU will require more energy and supporting hardware to support its power.

@@ -1,0 +1,1 @@
+Multithreading is a process during which a single processor executes multiple threads simultaneously. This allows the processor to divide tasks into separate threads and run them in parallel, thereby increasing the utilization of available system resources and improving performance.

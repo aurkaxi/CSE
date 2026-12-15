@@ -1,0 +1,1 @@
+Single-core CPUs are cheaper than multi-core CPUs, and they consume less power. This makes them great options for laptops, tablets, and other mobile devices. They also work well if the tasks you need to complete are relatively simple or don’t require too much multitasking. On the other hand, they will lack the performance of a multi-core CPU.

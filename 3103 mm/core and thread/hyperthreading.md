@@ -1,0 +1,1 @@
+Hyperthreading further increases the performance of multi-core processors by allowing them to execute two threads concurrently. The process works by sharing the resources of each core between two threads. That way, both can be active at the same time while accessing the same cache memory, registers, and execution units
