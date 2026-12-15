@@ -1,0 +1,13 @@
+1. `ADD`
+2. `SUB`
+3. `ADC`
+4. `SBB`
+5. `INC`
+6. `DEC`
+7. `MUL`
+8. `DIV`
+9. `CMP`
+10. `DAA`
+11. `DAS`
+12. `AAM`
+13. `AAD`

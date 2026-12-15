@@ -1,0 +1,1 @@
+- It is used to hold high 16-bit result in $16 \times 16$ multiplication.

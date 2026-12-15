@@ -1,0 +1,1 @@
+- The contents of the `BX` register can be used for addressing. `BX` register is similar to the `HL` register pair of 8085 MP.

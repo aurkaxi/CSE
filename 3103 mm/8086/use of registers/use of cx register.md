@@ -1,0 +1,1 @@
+- Some instructions such as shift, rotate and loop instructions use the contents of `CX` as a counter.

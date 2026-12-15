@@ -1,0 +1,1 @@
+**$\overline{TEST}$:** It is an input pin and is only used by the `WAIT` instruction. The 8086 enters a wait state after execution of the `WAIT` instruction until a LOW is seen on the $\overline{TEST}$ pin.
