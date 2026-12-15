@@ -1,0 +1,4 @@
+* **Improved performance:** DMA improves system performance by freeing up the CPU to perform other tasks while data is being transferred between memory and I/O devices. This allows for faster and more efficient data transfer.
+* **Reduced CPU overhead:** With DMA, the CPU is not required to be involved in data transfer, which reduces the CPU overhead and allows it to focus on other tasks. This is particularly useful in real-time systems where low latency and fast response times are important.
+* **Support for high-bandwidth devices:** DMA can support high-bandwidth devices such as graphics cards and network interfaces that require fast data transfer rates.
+* **Efficient use of system resources:** DMA allows multiple devices to access memory simultaneously, which makes more efficient use of system resources.
