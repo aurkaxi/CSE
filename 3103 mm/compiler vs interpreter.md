@@ -1,0 +1,2 @@
+The compiler reads the entire program first and translates it into the object code that is executed by the microprocessor. 
+On the other hand, the interpreter reads one instruction at a time, produces its object code and executes the instruction before reading the next instruction.

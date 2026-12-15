@@ -1,0 +1,1 @@
+Memory is a device that stores such binary information as instruction and data and provides that information to the microprocessor whenever necessary.

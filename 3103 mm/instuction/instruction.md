@@ -1,0 +1,1 @@
+A command in binary that is recognized and executed by the computer to accomplish a task.

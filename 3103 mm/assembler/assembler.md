@@ -1,0 +1,1 @@
+A computer program that translates the assembly language program from mnemonics into binary code is called assembler.

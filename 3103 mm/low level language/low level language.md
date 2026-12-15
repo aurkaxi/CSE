@@ -1,0 +1,1 @@
+The combination of machine language and assembly language is called low level language.

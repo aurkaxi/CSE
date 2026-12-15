@@ -1,0 +1,1 @@
+ Microprocessor is a part of a microcomputer, but on the other hand, microcomputer is a complete computer similar to any other computer.

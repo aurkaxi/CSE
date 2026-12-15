@@ -1,0 +1,1 @@
+microprocessor is a programmable logic device that reads binary instruction from a storage device called memory and accepts binary data as input and processes these data according to those instructions and provides results as output

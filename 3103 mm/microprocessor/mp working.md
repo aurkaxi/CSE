@@ -1,0 +1,3 @@
+The microprocessor works as a CPU.
+1. The microprocessor contains arithmetic logic unit (ALU), control unit (CU), memory device, Input and Output device like CPU.
+2. The CPU takes some data from various register and then some operation such as arithmetic, logical performs on it. In the same way the microprocessor takes some data from the memory or input device and then some operation like arithmetic or logical performs on it.

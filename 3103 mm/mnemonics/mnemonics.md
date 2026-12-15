@@ -1,0 +1,1 @@
+A combination of letters to suggest the operation of the instruction.

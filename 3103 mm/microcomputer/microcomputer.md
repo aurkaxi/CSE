@@ -1,0 +1,1 @@
+a computer that is designed using microprocessor as its cpu is known as a microcomputer. 

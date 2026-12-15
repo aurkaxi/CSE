@@ -1,0 +1,1 @@
+Programming languages those are intended to be machine independent are called high level language. FORTRAN, BASIC, C++ etc. are high level language.
