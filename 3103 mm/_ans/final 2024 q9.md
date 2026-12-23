@@ -63,6 +63,6 @@
 ---
 
 ### Navigation
-* [[_final 2024]]
+* [[3103 mm/_que/_final 2024]]
 * [[8086 flag operations]]
 * [[8086 flag registers]]

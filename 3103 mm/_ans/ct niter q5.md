@@ -53,4 +53,4 @@ $$\textbf{Physical Address} = \mathbf{32500\text{H}}$$
 
 ### Navigation
 * [[8086 memory segmentation]]
-* [[_ct niter]]
+* [[3103 mm/_que/_ct niter]]
