@@ -17,7 +17,7 @@
 	1. [[partial derivatives question define three variables]] Define partial derivatives for three variables. 
 	2. [[higher order partial derivatives question polynomial second partials]] Find the second partial derivatives of $f(x, y) = x^3 + x^2y^3 - 2y^2$.
 11. [[higher order partial derivatives question laplace equation log arctan]] Show that $u(x, y) = a ln(x^2 + y^2) + b tan^-1(y/x)$ is a solution of Laplace's equation.
-12. [[relative minimums and maximums question local extreme values]] Find the extreme values of $f(x, y) = x^3 + 3xy^2 - 15x^2 - 15y^2 + 72x$.
+12. [[relative minimums and maximums question factoring cases]] Find the extreme values of $f(x, y) = x^3 + 3xy^2 - 15x^2 - 15y^2 + 72x$.
 13. [[double integrals over general regions question inverse tangent dx dy]] Find the value of the integral $int_1^e int_0^y (dx dy)/(x^2 + y^2)$.
 14. [[change of variables question trapezoidal region exponential]] Evaluate the integral $int int_R e^((x+y)/(x-y)) dA$, where $R$ is the trapezoidal region with vertices $(1, 0), (2, 0), (0, -2), (0, -1)$.
 15. [[limits question continuity at origin]] Discuss the continuity of the following function at $(0, 0)$: $F(x, y) = { (x^2y^2)/(x^4 + y^4) when (x, y) != (0, 0), 0 when (x, y) = (0, 0) }$.

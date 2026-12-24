@@ -22,7 +22,7 @@
 20. [[curl and divergence question short notes physical properties]] Write short notes and physical properties of (i) Divergence, (ii) Curl.
 21. [[3d coordinate system question unit vector parallel to resultant]] Find a unit vector parallel to the resultant of vectors $r_1 = 2 hat i + 4 hat j - 5 hat k, r_2 = hat i + 2 hat j + 3 hat k$.
 22. [[limits question define limit and continuity]] Define limit and continuity ($epsilon - delta$) for multivariable functions.
-23. [[relative minimums and maximums question local extreme values]] Find the local extreme values of $f(x, y) = 3y^2 - 2y^3 - 3x^2 + 6xy$.
+23. [[relative minimums and maximums question linear substitution]] Find the local extreme values of $f(x, y) = 3y^2 - 2y^3 - 3x^2 + 6xy$.
 24. [[arc length with vector functions question helix path length]] A glider is soaring upward along the helix $r(t) = (cos t) hat i + (sin t) hat j + t hat k$. How long is the glider's path from $t = 0$ to $t = 2pi$?
 25. [[lagrange multipliers question linear function on unit circle]] Find the maximum and minimum values of the function $f(x, y) = 3x + 4y$ on the circle $x^2 + y^2 = 1$.
 26. [[iterated integrals question volume under paraboloid on rectangle]] Find the volume of the region bounded above by the elliptical paraboloid $z = 10 + x^2 + 3y^2$ and below by the rectangle $R: 0 <= x <= 1, 0 <= y <= 2$.
