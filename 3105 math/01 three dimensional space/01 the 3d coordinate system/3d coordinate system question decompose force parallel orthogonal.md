@@ -9,7 +9,7 @@ method: Express the parallel part as a scalar multiple cv of v, and find c using
 A force $F = 2 \hat{i} + \hat{j} + 3k$ is applied to a spacecraft with velocity vector $v = 3 \hat{i} - j$. Express $F$ as a sum of a vector parallel to $v$ and a vector orthogonal to $v$.
 
 # Method
-Write $\vec{F} = \vec{F}_{\parallel} + \vec{F}_{\perp}$ where $\vec{F}_{\parallel} = c\vec{v}$ and $\vec{F}_{\perp} \cdot \vec{v} = 0$, giving $c = \frac{\vec{F} \cdot \vec{v}}{\|\vec{v}\|^2}$.
+Write $\vec{F} = \vec{F}_{\parallel} + \vec{F}_{\perp}$ where $\vec{F}_{\parallel} = c\vec{v}$ and $\vec{F}_{\perp} \cdot \vec{v} = 0$, giving $c = (vec(F) * vec(v)) / (||vec(v)||^2)$.
 # Solution
 **Given:**
 - $\vec{F} = 2\hat{i} + \hat{j} + 3\hat{k} = \langle 2, 1, 3 \rangle$ (applied force vector)
