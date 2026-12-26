@@ -9,7 +9,9 @@
 4. 
 	1. [[curl and divergence question define curl and divergence]] Describe Divergence and Curl. 
 	2. [[directional derivatives question grad r to the n]] Show that $grad r^n = n r^(n-2) r$.
-5. [[curl and divergence question irrotational parameters and gradient]] Determine the constants $a, b, c$ so that $V = (x + 2y + az) hat i + (bx - 3y - z) hat j + (4x + cy + 2z) hat k$ is irrotational and establish that $V$ can be expressed as the gradient of a scalar function.
+5. 
+	1. [[curl and divergence question irrotational parameters a b c]] Determine the constants $a, b, c$ so that $V = (x + 2y + az) hat i + (bx - 3y - z) hat j + (4x + cy + 2z) hat k$ is irrotational 
+	2. [[conservative vector fields question potential function of irrotational vector field]] and establish that $V$ can be expressed as the gradient of a scalar function.
 6. [[velocity and acceleration question integrate acceleration ivp]] The acceleration of a particle at any time $t >= 0$ is given by $a = (dv)/(dt) = 12 cos 2t hat i - 8 sin 2t hat j + 16t hat k$. If the velocity $v$ and displacement $r$ are zero at $t = 0$, find $v$ and $r$ at any time.
 7. [[divergence theorem question state and prove]] State and prove the divergence theorem.
 8. 
