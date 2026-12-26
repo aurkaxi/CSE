@@ -41,7 +41,36 @@ Here $a = 1$, $b = 1$, and $c = 2$. Since the negative sign is in front of the $
   $$-z^2/4 = 1$$
   No real solution, so the surface never crosses the $z$-axis.
 
-### 3. How to Sketch
-1. Draw the unit circle $x^2 + y^2 = 1$ in the $xy$-plane ($z = 0$) passing through $(+-1, 0, 0)$ and $(0, +-1, 0)$.
-2. Draw larger circles of radius $sqrt(2)$ parallel to the $xy$-plane at $z = 2$ and $z = -2$.
-3. Connect the circles with smooth, outward-curving hyperbolic branches opening away from the $z$-axis in the $xz$- and $yz$-planes to form a single connected hourglass-like surface.
+### 3. Sketch
+```desmos-graph
+left=7; right=13
+bottom=7; top=13
+width=500; height=500
+grid=false
+---
+x=10|black|7.2<y<12.8
+y=10+0.3(x-10)|black|7.8<x<12.2
+y=10-0.3(x-10)|black|7.8<x<12.2
+y=10-0.3\sqrt{1-(x-10)^2}|red
+y=10+0.3\sqrt{1-(x-10)^2}|red|dashed
+y=12-0.3\sqrt{2-(x-10)^2}|blue
+y=12+0.3\sqrt{2-(x-10)^2}|blue
+y=8-0.3\sqrt{2-(x-10)^2}|blue
+y=8+0.3\sqrt{2-(x-10)^2}|blue|dashed
+x=10+\sqrt{1+\frac{(y-10)^2}{4}}|purple|8<y<12
+x=10-\sqrt{1+\frac{(y-10)^2}{4}}|purple|8<y<12
+(7.8,9.34)|black|label:x
+(12.2,9.34)|black|label:y
+(10,12.8)|black|label:z
+(9.293,9.788)|red|label:(1,0,0)
+(10.707,9.788)|red|label:(0,1,0)
+(10.707,10.212)|red|label:(-1,0,0)
+(9.293,10.212)|red|label:(0,-1,0)
+y=12|blue|dashed|10<x<11.414
+y=8|blue|dashed|10<x<11.414
+(10,12)|blue|label:z = 2
+(10,8)|blue|label:z = -2
+(10.707,12)|blue|label:r = √2
+(10.707,8)|blue|label:r = √2
+```
+
