@@ -18,7 +18,10 @@
 	1. [[curl and divergence question solenoidal parameter a]] Determine the constant $a$ so that the vector $V = (x + 3y) hat i + (y - 2z) hat j + (x + az) hat k$ is solenoidal 
 	2. [[directional derivatives question scalar field at point]] find the directional derivative of $varphi = x^2 y z + 4x z^2$ at $(1, -2, -1)$ in the direction $2 hat i - hat j - 2 hat k$.
 9. [[higher order partial derivatives question second order derivatives]] Find the second-order partial derivatives of $f(x, y) = x^2 y^3 + x^4 y$.
-10. [[fundamental theorem for line integrals question conservative work and potential]] Show that $vec F = (2xy + z^3) hat i + x^2 hat j + 3x z^2 hat k$ is a conservative field. Find its scalar potential and also the work done in moving a particle from $(1, -2, 1)$ to $(3, 1, 4)$.
+10. 
+	1. [[curl and divergence question show vector field is conservative]] Show that $vec F = (2xy + z^3) hat i + x^2 hat j + 3x z^2 hat k$ is a conservative field. 
+	2. [[conservative vector fields question scalar potential of force field]] Find its scalar potential 
+	3. [[fundamental theorem for line integrals question work done by conservative force]] and also the work done in moving a particle from $(1, -2, 1)$ to $(3, 1, 4)$.
 11. 
 	1. [[triple integrals question short note volume integral]] Define volume integral.
 	2. [[triple integrals question volume common to intersecting cylinders]] Calculate the volume of the region common to the intersecting cylinders $x^2 + y^2 = a^2$ and $x^2 + z^2 = a^2$.

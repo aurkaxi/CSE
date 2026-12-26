@@ -14,7 +14,9 @@
 8. 
 	1. [[curl and divergence question define solenoidal]] Define Solenoidal. 
 	2. [[curl and divergence question irrotational not solenoidal]] Show that vector field $vec A = (z^2 + 2x + 3y) hat i + (3x + 2y + z) hat j + (y + 2zx) hat k$ is irrotational but not solenoidal.
-9. [[conservative vector fields question show conservative and find potential]] Show that $vec F = (x^2 - yz) hat i + (y^2 - xz) hat j + (z^2 - xy) hat k$ is a conservative force field. Find scalar potential $Phi$ of $vec F$.
+9. 
+	1. [[curl and divergence question show vector field is conservative]] Show that $vec F = (x^2 - yz) hat i + (y^2 - xz) hat j + (z^2 - xy) hat k$ is a conservative force field. 
+	2. [[conservative vector fields question scalar potential of force field]] Find scalar potential $Phi$ of $vec F$.
 10. 
 	1. [[partial derivatives question define three variables]] Define partial derivatives for three variables. 
 	2. [[higher order partial derivatives question polynomial second partials]] Find the second partial derivatives of $f(x, y) = x^3 + x^2y^3 - 2y^2$.

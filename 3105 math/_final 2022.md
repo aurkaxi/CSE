@@ -11,7 +11,9 @@
 	2. [[curl and divergence question define curl and divergence]] curl of a vector function
 	3. [[triple integrals question short note volume integral]] Volume integral.
 8. [[curl and divergence question curl of curl identity]] Prove that $\underline{\nabla} \wedge (\underline{\nabla} \wedge \underline{A}) = \underline{\nabla}(\underline{\nabla}.\underline{A}) - \nabla^2 \underline{A}$.
-9. [[conservative vector fields question show conservative and find potential]] Show that $\underline{F} = (x^2 - yz)\underline{i} + (y^2 - zx)\underline{j} + (z^2 - xy)\underline{k}$ is a conservative force field. Find scalar potential $\varphi$ of $\underline{F}$.
+9. 
+	1. [[curl and divergence question show vector field is conservative]] Show that $\underline{F} = (x^2 - yz)\underline{i} + (y^2 - zx)\underline{j} + (z^2 - xy)\underline{k}$ is a conservative force field. 
+	2. [[conservative vector fields question scalar potential of force field]] Find scalar potential $\varphi$ of $\underline{F}$.
 10. 
 	1. [[partial derivatives question define two variables]] Define Partial derivatives for two variables. 
 	2. [[higher order partial derivatives question polynomial second partials]] Find the second partial derivatives of $f(x, y) = x^3 + x^2 y^3 - 2y^2$.

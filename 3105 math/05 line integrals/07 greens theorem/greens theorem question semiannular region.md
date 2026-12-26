@@ -4,74 +4,56 @@ source:
   - final 2022 Q17
 method: apply Green's Theorem to convert the line integral into a double integral of (Q_x - P_y) over the semiannular region D, then evaluate in polar coordinates
 ---
-
 # Question
-Evaluate $\int_C x^4 dx + 3xy dy$, where $C$ is the boundary of the semiannular region $D$ in the upper half-plane between the circles $x^2 + y^2 = 1$ and $x^2 + y^2 = 4$ using Green's theorem.
+Evaluate $oint_C x^4 dx + 3xy dy$ using Green's theorem, where $C$ is the boundary of the semiannular region $D$ in the upper half plane between the circles $x^2 + y^2 = 1$ and $x^2 + y^2 = 4$.
 
 # Method
-1. Identify $P(x, y)$ and $Q(x, y)$ from $\int_C P dx + Q dy$, and verify that $P$ and $Q$ have continuous first-order partial derivatives on $D$.
-2. Compute $Q_x = (del Q)/(del x)$ and $P_y = (del P)/(del y)$, and apply **Green's Theorem** (assuming $C$ is positively oriented):
-   $$\int_C P dx + Q dy = iint_D ((del Q)/(del x) - (del P)/(del y)) dA$$
-3. Express the semiannular region $D$ in polar coordinates ($1 <= r <= 2$, $0 <= theta <= pi$) with $y = r sin theta$ and $dA = r dr d theta$, then evaluate the iterated integral.
+1. Identify $P$ and $Q$, and check their first order partial derivatives.
+2. Apply Green's theorem, with $C$ positively oriented:
+
+$$
+oint_C P dx + Q dy = int int_D ((del Q)/(del x) - (del P)/(del y)) dA
+$$
+
+3. Evaluate the double integral in polar coordinates.
 
 # Solution
-
-## 1. Identify $P$, $Q$, and Apply Green's Theorem
-
-From $\int_C x^4 dx + 3xy dy$, we have:
+Here
 
 $$
-P(x, y) &= x^4
-
-Q(x, y) &= 3xy
+P = x^4, quad Q = 3xy
 $$
 
-Both $P$ and $Q$ are polynomials, so they have continuous first-order partial derivatives on $D$. Their partial derivatives are:
+Their first order partial derivatives are:
 
 $$
-Q_x &= (del Q)/(del x) = 3y
+P_x = 4x^3, quad P_y = 0
 
-P_y &= (del P)/(del y) = 0
+Q_x = 3y, quad Q_y = 3x
 $$
 
-Assuming $C$ is positively oriented (counter-clockwise around $D$), Green's Theorem gives:
+All of these are polynomials, so they are continuous on $D$ and its boundary. Taking $C$ counter-clockwise, by Green's theorem,
 
 $$
-int_C x^4 dx + 3xy dy &= iint_D ((del Q)/(del x) - (del P)/(del y)) dA
+oint_C x^4 dx + 3xy dy & = int int_D (Q_x - P_y) dA
 
-&= iint_D (3y - 0) dA
-
-&= iint_D 3y dA
+& = int int_D 3y dA
 $$
 
-## 2. Convert to Polar Coordinates and Evaluate
-
-The region $D$ is the upper half of the annulus between $x^2 + y^2 = 1$ and $x^2 + y^2 = 4$, which in polar coordinates is:
+In polar coordinates, $D$ is given by $1 <= r <= 2$, $0 <= theta <= pi$, with $y = r sin theta$ and $dA = r dr d theta$. So
 
 $$
-1 <= r <= 2
+oint_C x^4 dx + 3xy dy & = int_0^pi int_1^2 3r sin theta r dr d theta
 
-0 <= theta <= pi
-$$
+& = int_0^pi int_1^2 3r^2 sin theta dr d theta
 
-Using $y = r sin theta$ and $dA = r dr d theta$:
+& = int_0^pi [r^3]_1^2 sin theta d theta
 
-$$
-int_C x^4 dx + 3xy dy &= int_0^pi int_1^2 3(r sin theta) r dr d theta
+& = 7 int_0^pi sin theta d theta
 
-&= 3 int_0^pi int_1^2 r^2 sin theta dr d theta
+& = 7 [-cos theta]_0^pi
 
-&= 3 int_0^pi [ (1)/(3) r^3 sin theta ]_1^2 d theta
+& = 7 (1 + 1)
 
-&= 3 int_0^pi ((8)/(3) - (1)/(3)) sin theta d theta
-
-&= 7 int_0^pi sin theta d theta
-
-&= 7 [-cos theta]_0^pi
-
-&= 7 (-cos pi + cos 0)
-
-&= 7 (1 + 1)
-
-&= 14
+& = 14
 $$
