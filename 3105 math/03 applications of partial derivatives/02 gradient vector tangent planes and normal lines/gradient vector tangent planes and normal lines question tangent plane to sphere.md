@@ -2,6 +2,7 @@
 type: question
 source:
   - final 2022 Q6
+  - final 2023 Q3
 method: treat the surface as a level surface F(x, y, z) = k, compute the gradient vector at the point to get the normal vector, and substitute into the tangent plane equation
 ---
 

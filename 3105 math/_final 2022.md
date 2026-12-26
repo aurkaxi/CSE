@@ -8,7 +8,7 @@
 	2. [[gradient vector tangent planes and normal lines question tangent plane to sphere]] Find the tangent plane to the surfaces $x^2 + y^2 + z^2 = 9$ at the point $(2, -1, 2)$.
 7. Short note:
 	1. [[line integrals part i question short note line integral]] Line integral
-	2. [[curl and divergence question short note curl]] curl of a vector function
+	2. [[curl and divergence question define curl and divergence]] curl of a vector function
 	3. [[triple integrals question short note volume integral]] Volume integral.
 8. [[curl and divergence question curl of curl identity]] Prove that $\underline{\nabla} \wedge (\underline{\nabla} \wedge \underline{A}) = \underline{\nabla}(\underline{\nabla}.\underline{A}) - \nabla^2 \underline{A}$.
 9. [[conservative vector fields question show conservative and find potential]] Show that $\underline{F} = (x^2 - yz)\underline{i} + (y^2 - zx)\underline{j} + (z^2 - xy)\underline{k}$ is a conservative force field. Find scalar potential $\varphi$ of $\underline{F}$.

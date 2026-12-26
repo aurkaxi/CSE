@@ -1,6 +1,8 @@
 1. [[curl and divergence question irrotational parameters a b c]] If the vector $F = (x + 2y + az)i + (bx - 3y - z)j + (4x + cy + 2z)k$ is irrotational, find $a, b, c$.
 2. [[gradient vector tangent planes and normal lines question angle between surfaces]] Find the angle at point $(1, -2, 1)$ between the surfaces $xy^2z = 3x + z^2$ and $3x^2 - y^2 + 2z = 1$.
-3. [[gradient vector tangent planes and normal lines question tangent plane and normal line to sphere]] Find the equation of tangent plane & normal of the surface $x^2 + y^2 + z^2 = 9$ at point $(2, -1, 2)$.
+3. 
+	1. [[gradient vector tangent planes and normal lines question tangent plane to sphere]] Find the equation of tangent plane of the surface $x^2 + y^2 + z^2 = 9$ at point $(2, -1, 2)$.
+	2. [[gradient vector tangent planes and normal lines question normal line to sphere]] Find the equation of normal of the surface $x^2 + y^2 + z^2 = 9$ at point $(2, -1, 2)$.
 4. Explain 
 	1. [[arc length with vector functions question explain arc length]] Arc-length and 
 	2. [[tangent normal and binormal vectors question explain tangent line]] Tangent line.
