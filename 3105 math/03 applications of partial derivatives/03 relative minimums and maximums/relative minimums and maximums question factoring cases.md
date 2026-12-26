@@ -8,11 +8,11 @@ method: compute first- and second-order partial derivatives, factor f_y = 0 into
 Find the extreme values of $f(x, y) = x^3 + 3xy^2 - 15x^2 - 15y^2 + 72x$.
 
 # Method
-1. Compute the first-order partial derivatives $f_x = (del f)/(del x)$ and $f_y = (del f)/(del y)$, and the second-order partial derivatives $f_(xx) = (del^2 f)/(del x^2)$, $f_(yy) = (del^2 f)/(del y^2)$, and $f_(xy) = (del^2 f)/(del y del x)$.
+1. Compute the first-order partial derivatives $f_x = (del f)/(del x)$ and $f_y = (del f)/(del y)$, and the second-order partial derivatives $f_(x x) = (del^2 f)/(del x^2)$, $f_(yy) = (del^2 f)/(del y^2)$, and $f_(xy) = (del^2 f)/(del y del x)$.
 2. Find all critical points by solving $f_x = 0$ and $f_y = 0$ simultaneously, factoring $f_y = 0$ into separate cases.
-3. Evaluate $D(x, y) = f_(xx) f_(yy) - [f_(xy)]^2$ at each critical point $(a, b)$ and classify using the **Second Derivative Test**:
-   - $D > 0$ and $f_(xx)(a, b) > 0 =>$ relative minimum
-   - $D > 0$ and $f_(xx)(a, b) < 0 =>$ relative maximum
+3. Evaluate $D(x, y) = f_(x x) f_(yy) - [f_(xy)]^2$ at each critical point $(a, b)$ and classify using the **Second Derivative Test**:
+   - $D > 0$ and $f_(x x)(a, b) > 0 =>$ relative minimum
+   - $D > 0$ and $f_(x x)(a, b) < 0 =>$ relative maximum
    - $D < 0 =>$ saddle point
 4. Evaluate $f(a, b)$ at each relative extremum.
 
@@ -25,7 +25,7 @@ f_x &= (del f)/(del x) = 3x^2 + 3y^2 - 30x + 72
 
 f_y &= (del f)/(del y) = 6xy - 30y
 
-f_(xx) &= (del^2 f)/(del x^2) = 6x - 30
+f_(x x) &= (del^2 f)/(del x^2) = 6x - 30
 
 f_(yy) &= (del^2 f)/(del y^2) = 6x - 30
 
@@ -73,15 +73,15 @@ This gives $y = +- 1$, yielding the critical points $(5, 1)$ and $(5, -1)$.
 Compute $D(x, y)$:
 
 $$
-D(x, y) &= f_(xx) f_(yy) - [f_(xy)]^2
+D(x, y) &= f_(x x) f_(yy) - [f_(xy)]^2
 
 &= (6x - 30)(6x - 30) - (6y)^2
 
 &= 36(x - 5)^2 - 36y^2
 $$
 
-- At $(4, 0)$: $D(4, 0) = 36(-1)^2 - 0 = 36 > 0$ and $f_(xx)(4, 0) = 6(4) - 30 = -6 < 0$, so $(4, 0)$ is a **relative maximum**.
-- At $(6, 0)$: $D(6, 0) = 36(1)^2 - 0 = 36 > 0$ and $f_(xx)(6, 0) = 6(6) - 30 = 6 > 0$, so $(6, 0)$ is a **relative minimum**.
+- At $(4, 0)$: $D(4, 0) = 36(-1)^2 - 0 = 36 > 0$ and $f_(x x)(4, 0) = 6(4) - 30 = -6 < 0$, so $(4, 0)$ is a **relative maximum**.
+- At $(6, 0)$: $D(6, 0) = 36(1)^2 - 0 = 36 > 0$ and $f_(x x)(6, 0) = 6(6) - 30 = 6 > 0$, so $(6, 0)$ is a **relative minimum**.
 - At $(5, 1)$: $D(5, 1) = 36(0)^2 - 36(1)^2 = -36 < 0$, so $(5, 1)$ is a **saddle point**.
 - At $(5, -1)$: $D(5, -1) = 36(0)^2 - 36(-1)^2 = -36 < 0$, so $(5, -1)$ is a **saddle point**.
 

@@ -44,7 +44,7 @@ $ div vec F = grad cdot vec F $
 1. **Fluid flow interpretation:** If $vec F$ represents the velocity field of a flowing fluid, then $div vec F$ represents the **net rate of change of the mass of the fluid flowing from the point $(x, y, z)$ per unit volume** (the tendency of the fluid to diverge from a point).
 2. **Incompressible field:** If $div vec F = 0$ everywhere, the vector field $vec F$ is called **incompressible** (or **solenoidal**).
 3. **Divergence of a curl:** For any vector field $vec F$ with continuous second-order partial derivatives, $div(curl vec F) = 0$.
-4. **Relation to the Laplace operator:** $div(grad f) = grad cdot grad f = f_(xx) + f_(yy) + f_(zz) = grad^2 f$.
+4. **Relation to the Laplace operator:** $div(grad f) = grad cdot grad f = f_(x x) + f_(yy) + f_(zz) = grad^2 f$.
 5. **Vector form of Green's Theorem (flux form):** $oint_C vec F cdot vec n ds = int int_D div vec F dA$, where $vec n$ is the outward unit normal to $C$.
 
 ---

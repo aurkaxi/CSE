@@ -23,7 +23,7 @@ These topics are understandable in a couple of hours each, but they involve mult
 3. **05.02–05.04 Line Integrals (Part I, Part II, & Vector Fields):** Straightforward once a curve is parameterized, but curve parameterization (lines, circles, ellipses, piecewise paths) takes practice.
 4. **05.05 Fundamental Theorem for Line Integrals & 05.06 Conservative Vector Fields:** Conceptually clean, though finding a potential function $f$ by partial integration and matching constants takes careful bookkeeping.
 5. **05.07 Green's Theorem:** Easy to apply on simple regions once you know how to set up double integrals, though the full proof (splitting into Type I and Type II regions) takes time.
-6. **03.03 Relative Minimums and Maximums:** The Second Derivative Test ($D = f_(xx) f_(yy) - (f_(xy))^2$) is mechanical, but solving nonlinear critical-point systems ($f_x = 0, f_y = 0$) can require careful factoring and casework.
+6. **03.03 Relative Minimums and Maximums:** The Second Derivative Test ($D = f_(x x) f_(yy) - (f_(xy))^2$) is mechanical, but solving nonlinear critical-point systems ($f_x = 0, f_y = 0$) can require careful factoring and casework.
 7. **01.04 Quadric Surfaces & 01.05 Functions of Several Variables:** Recognizing 3D shapes (ellipsoids, paraboloids, hyperboloids, cones) from traces and level curves takes spatial intuition.
 
 ## 3. Topics to Skip (Highest Complexity & Time Sink)
