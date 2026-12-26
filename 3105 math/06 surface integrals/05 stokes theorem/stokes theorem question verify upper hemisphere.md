@@ -5,129 +5,98 @@ source:
   - final 2024 Q21
 method: evaluate the boundary line integral along the unit circle in the xy-plane and the surface integral of curl A over the upper hemisphere in spherical coordinates, then confirm both equal pi
 ---
-
 # Question
-Verify Stokes' theorem for $A = (2x - y) hat i - yz^2 hat j - y^2 z hat k$, where $S$ is the upper half surface of the sphere $x^2 + y^2 + z^2 = 1$, and $C$ is its boundary.
+Verify Stokes' theorem for $vec A = (2x - y) hat i - yz^2 hat j - y^2 z hat k$, where $S$ is the upper half surface of the sphere $x^2 + y^2 + z^2 = 1$, and $C$ is its boundary.
 
 # Method
-1. State **Stokes' Theorem**: $oint_C vec A cdot d vec r = int int_S curl vec A cdot d vec S$.
-2. **Line integral (LHS):** Parameterize the boundary circle $C$ ($x^2 + y^2 = 1$, $z = 0$) counterclockwise (consistent with the upward/outward orientation of $S$) and evaluate $oint_C vec A cdot d vec r$.
-3. **Surface integral (RHS):** Compute $curl vec A = grad xx vec A$, parameterize the upper hemisphere $S$ in spherical coordinates, find the upward/outward normal $vec r_varphi xx vec r_theta$, and evaluate $int int_S curl vec A cdot d vec S$.
-4. Confirm that both sides give the same value.
+1. State Stokes' theorem.
+2. Evaluate the line integral along the boundary $C$, taken counter-clockwise.
+3. Evaluate the surface integral of $"curl " vec A$ over $S$.
+4. Show that both sides are equal.
 
 # Solution
-
-To verify Stokes' Theorem, we evaluate both sides of $oint_C vec A cdot d vec r = int int_S curl vec A cdot d vec S$.
-
----
-
-### 1. Line Integral (LHS)
-
-The surface $S$ is the upper hemisphere $x^2 + y^2 + z^2 = 1$ ($z >= 0$) with upward/outward orientation. Its boundary $C$ is the unit circle $x^2 + y^2 = 1$ in the $xy$-plane ($z = 0$), oriented counterclockwise so that $S$ stays on the left when walking along $C$ with head pointing in the normal direction.
-
-Parameterize $C$ by:
-
-$vec r(t) = cos t hat i + sin t hat j + 0 hat k$, $0 <= t <= 2pi$
-
-Then $x = cos t$, $y = sin t$, $z = 0$, and:
-
-$vec r'(t) = -sin t hat i + cos t hat j$
-
-Evaluating $vec A$ along $C$ (where $z = 0$):
-
-$vec A(vec r(t)) = (2cos t - sin t) hat i - (sin t)(0)^2 hat j - (sin^2 t)(0) hat k = (2cos t - sin t) hat i$
-
-Taking the dot product:
+By Stokes' theorem,
 
 $$
-vec A(vec r(t)) cdot vec r'(t) &= (2cos t - sin t)(-sin t)
-
-&= -2sin t cos t + sin^2 t
-
-&= -sin(2t) + (1 - cos(2t))/2
+oint_C vec A . d vec r = int int_S ("curl " vec A) . d vec S
 $$
 
-Integrating from $0$ to $2pi$:
+## 1. Line integral (LHS)
+The boundary $C$ is the circle $x^2 + y^2 = 1$, $z = 0$. So
 
 $$
-oint_C vec A cdot d vec r &= int_0^(2pi) (-sin(2t) + 1/2 - 1/2 cos(2t)) dt
+vec r(t) = cos t hat i + sin t hat j, quad 0 <= t <= 2pi
 
-&= [ 1/2 cos(2t) + 1/2 t - 1/4 sin(2t) ]_0^(2pi)
-
-&= (1/2 + pi - 0) - (1/2 + 0 - 0)
-
-&= pi
+vec r'(t) = -sin t hat i + cos t hat j
 $$
 
----
-
-### 2. Surface Integral (RHS)
-
-Let $vec A = P hat i + Q hat j + R hat k$, where $P = 2x - y$, $Q = -yz^2$, and $R = -y^2 z$. Compute the required partial derivatives:
+On $C$:
 
 $$
-R_y = (del R)/(del y) = -2yz, & Q_z = (del Q)/(del z) = -2yz
-
-P_z = (del P)/(del z) = 0, & R_x = (del R)/(del x) = 0
-
-Q_x = (del Q)/(del x) = 0, & P_y = (del P)/(del y) = -1
+vec A(vec r(t)) = (2 cos t - sin t) hat i
 $$
 
-The curl of $vec A$ is:
+Then
 
 $$
-curl vec A &= grad xx vec A
+oint_C vec A . d vec r & = int_0^(2pi) (2 cos t - sin t)(-sin t) dt
 
-&= |( hat i, hat j, hat k ), ( (del)/(del x), (del)/(del y), (del)/(del z) ), ( 2x - y, -yz^2, -y^2 z )|
+& = int_0^(2pi) (-sin 2t + 1/2 - 1/2 cos 2t) dt
 
-&= (R_y - Q_z) hat i + (P_z - R_x) hat j + (Q_x - P_y) hat k
+& = [1/2 cos 2t + t/2 - 1/4 sin 2t]_0^(2pi)
 
-&= (-2yz - (-2yz)) hat i + (0 - 0) hat j + (0 - (-1)) hat k
+& = (1/2 + pi) - 1/2
 
-&= hat k
+& = pi
 $$
 
-Parameterize the upper hemisphere $S$ ($x^2 + y^2 + z^2 = 1$, $z >= 0$) in spherical coordinates:
-
-$vec r(theta, varphi) = sin varphi cos theta hat i + sin varphi sin theta hat j + cos varphi hat k$, $0 <= theta <= 2pi$, $0 <= varphi <= pi/2$
-
-Compute the partial derivatives $vec r_varphi = (del vec r)/(del varphi)$ and $vec r_theta = (del vec r)/(del theta)$:
+## 2. Surface integral (RHS)
 
 $$
-vec r_varphi = (del vec r)/(del varphi) &= cos varphi cos theta hat i + cos varphi sin theta hat j - sin varphi hat k
+"curl " vec A & = grad xx vec A
 
-vec r_theta = (del vec r)/(del theta) &= -sin varphi sin theta hat i + sin varphi cos theta hat j
+& = det[hat i, hat j, hat k; del/(del x), del/(del y), del/(del z); 2x - y, -yz^2, -y^2 z]
+
+& = (-2yz + 2yz) hat i + (0 - 0) hat j + (0 + 1) hat k
+
+& = hat k
 $$
 
-Their cross product is:
+Parameterize $S$ in spherical coordinates:
 
 $$
-vec r_varphi xx vec r_theta &= |( hat i, hat j, hat k ), ( cos varphi cos theta, cos varphi sin theta, -sin varphi ), ( -sin varphi sin theta, sin varphi cos theta, 0 )|
+vec r(varphi, theta) = sin varphi cos theta hat i + sin varphi sin theta hat j + cos varphi hat k
 
-&= sin^2 varphi cos theta hat i + sin^2 varphi sin theta hat j + (sin varphi cos varphi cos^2 theta + sin varphi cos varphi sin^2 theta) hat k
-
-&= sin^2 varphi cos theta hat i + sin^2 varphi sin theta hat j + sin varphi cos varphi hat k
+0 <= varphi <= pi/2, quad 0 <= theta <= 2pi
 $$
 
-For $0 <= varphi <= pi/2$, the $hat k$-component $sin varphi cos varphi >= 0$, so $vec r_varphi xx vec r_theta$ points upward/outward, matching the orientation of $S$.
-
-Evaluating the surface integral:
+Then
 
 $$
-int int_S curl vec A cdot d vec S &= int int_D hat k cdot (vec r_varphi xx vec r_theta) dA
+vec r_varphi = cos varphi cos theta hat i + cos varphi sin theta hat j - sin varphi hat k
 
-&= int_0^(2pi) int_0^(pi/2) sin varphi cos varphi d varphi d theta
-
-&= int_0^(2pi) [ 1/2 sin^2 varphi ]_0^(pi/2) d theta
-
-&= int_0^(2pi) 1/2 d theta
-
-&= pi
+vec r_theta = -sin varphi sin theta hat i + sin varphi cos theta hat j
 $$
 
----
+$$
+vec r_varphi xx vec r_theta & = det[hat i, hat j, hat k; cos varphi cos theta, cos varphi sin theta, -sin varphi; -sin varphi sin theta, sin varphi cos theta, 0]
 
-### Conclusion
+& = sin^2 varphi cos theta hat i + sin^2 varphi sin theta hat j + sin varphi cos varphi hat k
+$$
 
-Since $oint_C vec A cdot d vec r = pi$ and $int int_S curl vec A cdot d vec S = pi$, Stokes' Theorem is verified.
+The $hat k$ component is non-negative, so this normal points outward. Therefore
 
+$$
+int int_S ("curl " vec A) . d vec S & = int_0^(2pi) int_0^(pi/2) hat k . (vec r_varphi xx vec r_theta) d varphi d theta
+
+& = int_0^(2pi) int_0^(pi/2) sin varphi cos varphi d varphi d theta
+
+& = int_0^(2pi) [1/2 sin^2 varphi]_0^(pi/2) d theta
+
+& = int_0^(2pi) 1/2 d theta
+
+& = pi
+$$
+
+## Conclusion
+Since LHS $= pi =$ RHS, Stokes' theorem is verified.
