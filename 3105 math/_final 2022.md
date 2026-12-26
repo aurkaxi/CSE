@@ -16,7 +16,7 @@
 	1. [[partial derivatives question define two variables]] Define Partial derivatives for two variables. 
 	2. [[higher order partial derivatives question polynomial second partials]] Find the second partial derivatives of $f(x, y) = x^3 + x^2 y^3 - 2y^2$.
 11. [[higher order partial derivatives question laplace equation exponential trig]] Describe Laplace's equation and harmonic functions. Show that the function $u(x, y) = e^x \sin y$ is a solution of Laplace's equation.
-12. [[tangent planes and linear approximations question elliptic paraboloid]] Find the tangent Plane to the elliptic paraboloid $z = 2x^2 + y^2$ at the point $(1, 1, 3)$.
+12. [[gradient vector tangent planes and normal lines question elliptic paraboloid]] Find the tangent Plane to the elliptic paraboloid $z = 2x^2 + y^2$ at the point $(1, 1, 3)$.
 13. [[change of variables question trapezoidal region exponential]] Evaluate the integral $\iint_R e^{(x+y)/(x-y)} \, dA$, where $R$ is the trapezoidal region with vertices $(1, 0)$, $(2, 0)$, $(0, -2)$, $(0, -1)$.
 14. [[conservative vector fields question test 2d vector field]] Determine whether or not the vector Field $\mathbf{F}(x, y) = (3 + 2xy)\mathbf{i} + (x^2 - 3y^2)\mathbf{j}$ is Conservative.
 15. [[surface integrals of vector fields question flux over unit sphere]] Find the flux of the vector field $\mathbf{F}(x, y, z) = z\,\mathbf{i} + y\,\mathbf{j} + x\,\mathbf{k}$ over the unit sphere $x^2 + y^2 + z^2 = 1$.
